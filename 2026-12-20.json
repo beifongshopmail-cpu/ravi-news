@@ -1,0 +1,488 @@
+{
+  "run": "2026-12-20",
+  "posts": [
+    {
+      "source": "r/riftboundtcg",
+      "url": "https://www.reddit.com/r/riftboundtcg/comments/1ypa2j8/overrated_cards_in_postban_radiance_please_read/",
+      "posted": "2026-12-20",
+      "tier": "community",
+      "kind": "announcement",
+      "text": "Overrated Cards in postban Radiance (Please read description!)"
+    },
+    {
+      "source": "r/riftboundtcg",
+      "url": "https://www.reddit.com/r/riftboundtcg/comments/1yovjs9/ai_on_rift_atlas_now/",
+      "posted": "2026-12-19",
+      "tier": "community",
+      "kind": "announcement",
+      "text": "AI on rift atlas now?"
+    },
+    {
+      "source": "r/riftboundtcg",
+      "url": "https://www.reddit.com/r/riftboundtcg/comments/1yov1k0/s5_china_city_challenges_fuzhou_guangzhou_wuhan/",
+      "posted": "2026-12-19",
+      "tier": "community",
+      "kind": "announcement",
+      "text": "S5 China City Challenges: Fuzhou, Guangzhou, Wuhan & Yantai (250+ Decklists)"
+    },
+    {
+      "source": "r/riftboundtcg",
+      "url": "https://www.reddit.com/r/riftboundtcg/comments/1yo1rff/underrated_cards_in_postban_radiance_meta/",
+      "posted": "2026-12-18",
+      "tier": "community",
+      "kind": "announcement",
+      "text": "Underrated Cards in Post-ban Radiance meta"
+    },
+    {
+      "source": "Riftbound",
+      "url": "https://www.facebook.com/playriftbound/posts/pfbid0Ek2pQZbnwC3Liqy5JtdH3pbgtKowCpexfaW79c9wEQBrudXTRNk9wsQddYL3gRfZl",
+      "posted": "2026-12-18",
+      "tier": "official",
+      "kind": "announcement",
+      "text": "Important info regarding #ConvergenceFest Hoodies: if you're having issues with your hoodie bleeding dye after the initial wash, please use the Contact Us form on the Riot merch store no later than January 15th. Our Customer Support team will contact you for proof of issues, and Riot will replace your …"
+    },
+    {
+      "source": "Riftbound",
+      "url": "https://playriftbound.com/en-us/news/announcements/legacy-preview-season/",
+      "links": [
+        "https://playriftbound.com/en-us/news/announcements/legacy-preview-season/",
+        "https://www.instagram.com/p/DhGQMTaAjsI/",
+        "https://www.facebook.com/playriftbound/posts/pfbid0Y7PMPyGxDNaNz8oPwTBxcxDyF1ZDa5Gb7YcQVbG8jJXPjU9a9oRHXe8PJu5DZsDBl",
+        "https://x.com/playriftbound/status/2133971721946550627",
+        "https://www.reddit.com/r/riftboundtcg/comments/1yo0q6l/legacy_preview_season_full_swing_on_january_4/"
+      ],
+      "posted": "2026-12-18",
+      "tier": "official",
+      "kind": "reveal",
+      "text": "Previews kick off December 13 at Convergence Fest, then in full swing on January 4. Below is a list of places or people you can check out on each of these days. The majority of them are being shared with friends, partners, and outlets all around the world though you’ll still find more than this list captures. …"
+    },
+    {
+      "source": "Riftbound",
+      "url": "https://facebook.com/61573928660847/posts/pfbid025yz9ZmKAZi4ESzmYd8TPxFzQoqcxNJNoBETZzFmj9v9ij8MDvnBJuz1tyDhVeGavl/",
+      "posted": "2026-12-18",
+      "tier": "official",
+      "kind": "announcement",
+      "text": "Pork the Poro is BACK! Let’s explore all the Convergence Fest activities! 🤩"
+    }
+  ],
+  "store_events": [
+    {
+      "cancelled": false,
+      "city": "Langford",
+      "date": "2026-12-20",
+      "fee": "",
+      "format": "",
+      "name": "Riftbound Sunday",
+      "store": "Everything Games",
+      "time": "12:30-6:00 PM",
+      "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-20",
+      "fee": "CA$15",
+      "format": "Summoner Skirmish, 1v1 Constructed",
+      "name": "Colossal Cards Victoria Radiance Skirmish 2",
+      "store": "Colossal Cards & Collectables",
+      "time": "3:00 PM",
+      "url": "https://playriftbound.com/en-US/events/117170913739919281"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-20",
+      "fee": "CA$5",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Skyhaven Sunday Nexus Night",
+      "store": "Skyhaven Games",
+      "time": "5:00 PM",
+      "url": "https://playriftbound.com/en-US/events/117454338043678755"
+    },
+    {
+      "cancelled": false,
+      "city": "Langford",
+      "date": "2026-12-21",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Everything Games",
+      "store": "Everything Games",
+      "time": "6:30 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-22",
+      "fee": "",
+      "format": "Casual Play",
+      "name": "Riftbound Casual Play Nights",
+      "store": "Rotty's Creations",
+      "time": "5:00-8:00 PM",
+      "url": "https://rottyscreations.com/"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-22",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-23",
+      "fee": "",
+      "format": "",
+      "name": "Riftbound Tournament",
+      "store": "Gauntlet Games",
+      "time": "6:00 PM",
+      "url": "https://www.gauntletgamesvictoria.ca/events"
+    },
+    {
+      "cancelled": false,
+      "city": "Langford",
+      "date": "2026-12-26",
+      "fee": "",
+      "format": "",
+      "name": "Riftbound Saturday",
+      "store": "Everything Games",
+      "time": "7:00-10:00 PM",
+      "url": "https://www.everythinggames.ca/pages/copy-of-advanced-search"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-27",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "12:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Langford",
+      "date": "2026-12-28",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Everything Games",
+      "store": "Everything Games",
+      "time": "6:30 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-29",
+      "fee": "",
+      "format": "Casual Play",
+      "name": "Riftbound Casual Play Nights",
+      "store": "Rotty's Creations",
+      "time": "5:00-8:00 PM",
+      "url": "https://rottyscreations.com/"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-29",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2026-12-30",
+      "fee": "",
+      "format": "",
+      "name": "Riftbound Tournament",
+      "store": "Gauntlet Games",
+      "time": "6:00 PM",
+      "url": "https://www.gauntletgamesvictoria.ca/events"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-02",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "12:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-03",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Skyhaven Games",
+      "store": "Skyhaven Games",
+      "time": "1:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Langford",
+      "date": "2027-01-04",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Everything Games",
+      "store": "Everything Games",
+      "time": "6:30 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-05",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-09",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "12:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-10",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Skyhaven Games",
+      "store": "Skyhaven Games",
+      "time": "1:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Langford",
+      "date": "2027-01-11",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Everything Games",
+      "store": "Everything Games",
+      "time": "6:30 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-12",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-13",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Gauntlet Games",
+      "store": "Gauntlet Games",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-16",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "12:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-17",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Skyhaven Games",
+      "store": "Skyhaven Games",
+      "time": "1:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Langford",
+      "date": "2027-01-18",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Everything Games",
+      "store": "Everything Games",
+      "time": "6:30 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-19",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Nexus Night",
+      "store": "Colossal Cards & Collectables",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-20",
+      "fee": "CA$10",
+      "format": "Nexus Nights, 1v1 Constructed",
+      "name": "Riftbound Nexus Night at Gauntlet Games",
+      "store": "Gauntlet Games",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-23",
+      "fee": "CA$40",
+      "format": "Pre-Rift, Limited - Sealed",
+      "name": "Legacy Pre-Rift",
+      "store": "North Park Framing and Collectibles",
+      "time": "11:00 AM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-23",
+      "fee": "CA$40",
+      "format": "Pre-Rift, Limited - Sealed",
+      "name": "Legacy Pre-Rift",
+      "store": "Colossal Cards & Collectables",
+      "time": "12:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Courtenay",
+      "date": "2027-01-23",
+      "fee": "CA$40",
+      "format": "Pre-Rift, Limited - Sealed",
+      "name": "Legacy Pre-Rift at Colossal Cards & Collectables Courtenay",
+      "store": "Colossal Cards & Collectables",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Courtenay%2C+BC%2C+Canada&lat=49.684139099999996&lng=-124.9904493&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Courtenay",
+      "date": "2027-01-24",
+      "fee": "CA$40",
+      "format": "Pre-Rift, Limited - Sealed",
+      "name": "Legacy Pre-Rift",
+      "store": "Colossal Cards & Collectables",
+      "time": "12:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Courtenay%2C+BC%2C+Canada&lat=49.684139099999996&lng=-124.9904493&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-24",
+      "fee": "CA$40",
+      "format": "Pre-Rift, Limited - Sealed",
+      "name": "Legacy Pre-Rift",
+      "store": "Skyhaven Games",
+      "time": "1:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Langford",
+      "date": "2027-01-25",
+      "fee": "CA$40",
+      "format": "Pre-Rift, Limited - Sealed",
+      "name": "Legacy Pre-Rift",
+      "store": "Everything Games",
+      "time": "6:30 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-01-27",
+      "fee": "CA$40",
+      "format": "Pre-Rift, Limited - Sealed",
+      "name": "Legacy Pre-Rift",
+      "store": "Gauntlet Games",
+      "time": "6:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-02-06",
+      "fee": "CA$15",
+      "format": "Nexus Cup, 2v2 Constructed",
+      "name": "Legacy Nexus Cup 2v2",
+      "store": "North Park Framing and Collectibles",
+      "time": "11:00 AM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Courtenay",
+      "date": "2027-02-06",
+      "fee": "CA$15",
+      "format": "Nexus Cup, 2v2 Constructed",
+      "name": "Legacy Nexus Cup 2v2 at Colossal Cards & Collectables",
+      "store": "Colossal Cards & Collectables",
+      "time": "3:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Courtenay%2C+BC%2C+Canada&lat=49.684139099999996&lng=-124.9904493&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-02-07",
+      "fee": "CA$15",
+      "format": "Nexus Cup, 2v2 Constructed",
+      "name": "Legacy Nexus Cup",
+      "store": "Colossal Cards & Collectables",
+      "time": "12:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    },
+    {
+      "cancelled": false,
+      "city": "Victoria",
+      "date": "2027-02-07",
+      "fee": "CA$15",
+      "format": "Nexus Cup, 2v2 Constructed",
+      "name": "Legacy Nexus Cup",
+      "store": "Skyhaven Games",
+      "time": "1:00 PM",
+      "url": "https://playriftbound.com/en-US/events?q=Victoria%2C+BC%2C+Canada&lat=48.4284207&lng=-123.36564440000001&distance=40234"
+    }
+  ]
+}
